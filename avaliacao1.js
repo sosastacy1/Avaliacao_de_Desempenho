@@ -19,9 +19,6 @@ if(resultado >= meta){
 }else{
     console.log(`${funcionario}, você não atingiu o objetivo! Faltou ${((diferenca / meta)* 100)}% para bater a meta estabelecida`)
 }
-
-
-
 console.log ("--------------------")
 console.log ("|       BÔNUS      |")
 console.log ("--------------------")
@@ -38,4 +35,3 @@ if(calculo < 70){
     console.log(`Bônus: 10%`)
     console.log(`Salário: Seu salário total será R$${salario * 1.10}`)
 }
-
